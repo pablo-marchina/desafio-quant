@@ -1,3 +1,19 @@
+# ARGOS — Quantitative Research
+
+Research project developed for the Itaú Asset Quant AI 2026 challenge, investigating prediction-market information around earnings events and evaluating whether it adds out-of-sample value to systematic decisions.
+
+**Research focus:** probability forecasting, statistical validation, pre-registered hypotheses, baseline comparisons and portfolio decision rules.
+
+**Key finding:** the frozen analysis supported predictive value for the tested probability signal, but rejected the incremental movement/flow hypothesis H2. The economic decision remained `C0_NO_TRADE`; this is not evidence of a profitable trading strategy. Temporal data availability remains a limitation to investigate.
+
+**Explore the evidence:** [scientific truth registry](registry/final_scientific_truth.json) · [submission freeze](docs/29_final_scientific_truth_submission_freeze.md) · [development journey](docs/30_complete_development_journey.md).
+
+**Historical submission status:** `STATUS.yaml` retains `FINAL_REPORT_AUTHORING_AND_QA` as the post-freeze phase label. This is the frozen submission record, not a claim that later extensions have been completed or that trading is authorized.
+
+*The original research record, frozen results, authorship and attribution are preserved below. This overview does not supersede the scientific registry.*
+
+---
+
 # ARGOS — Desafio Itaú Asset Quant AI 2026
 
 Repositório operacional, científico e reprodutível do **ARGOS**, projeto desenvolvido para o Desafio Itaú Asset Quant AI 2026.

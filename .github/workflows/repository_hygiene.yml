@@ -2,6 +2,18 @@ name: Repository Hygiene
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - README.md
+      - STATUS.yaml
+      - .gitignore
+      - .gitattributes
+      - docs/**
+      - registry/**
+      - scripts/**
+      - .github/workflows/repository_hygiene.yml
+      - .github/workflows/README.md
   push:
     branches: [main]
     paths:
