@@ -12,6 +12,30 @@ Research project developed for the Itaú Asset Quant AI 2026 challenge, investig
 
 *The original research record, frozen results, authorship and attribution are preserved below. This overview does not supersede the scientific registry.*
 
+## Research at a glance
+
+| Frozen evidence | Result |
+| --- | --- |
+| Scored out-of-sample events | 75 |
+| Date clusters | 54 |
+| H1 | Supported in the tested sample |
+| H2 | FAIL_UNDER_FROZEN_EXP07I |
+| Economic decision | C0_NO_TRADE |
+
+```mermaid
+flowchart LR
+ A[Earnings events and prediction-market observations] --> B[Chronological feature and label construction]
+ B --> C[Baseline and challenger probability forecasts]
+ C --> D[Date-clustered evaluation]
+ D --> E[Frozen hypothesis gates]
+ E --> F[Portfolio decision: no trade]
+```
+
+The diagram is conceptual. It does not certify point-in-time availability of every input. The frozen hypothesis decisions govern the interpretation, not the visual summary. Do not infer economic profitability from probabilistic performance.
+
+**Inspect:** [ART-030 result artifact](registry/art030_summary.json) · [scientific record](registry/final_scientific_truth.json) · [visual case study](https://pablo-marchina.github.io/case-studies.html#argos).
+
+
 ---
 
 # ARGOS — Desafio Itaú Asset Quant AI 2026
